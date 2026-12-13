@@ -2,8 +2,8 @@
 FACET-SNP-310 – Trabalho Final (2026.2)
 
 ## Integrantes
-- NOME COMPLETO DO ALUNO 1 – @usuario-github-1
-- Lana SOBRENOME – @usuario-github-2
+- David Costa de Araújo – @davidcdaraujo
+- Lana Emanuele de S. Moraes
 
 ## Tema, entidades e funcionalidades
 
