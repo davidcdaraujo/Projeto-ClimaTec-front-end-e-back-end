@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Segredos e configurações locais (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+
+# Build e logs
+dist/
+*.log
+npm-debug.log*
+
+# Sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
