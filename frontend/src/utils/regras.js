@@ -1,5 +1,4 @@
 // Regras de validação (rules do Vuetify) com mensagens em português
-import { hojeISO } from './formatadores';
 
 export const obrigatorio = (v) =>
   (v !== null && v !== undefined && String(v).trim() !== '') || 'Campo obrigatório.';
@@ -24,9 +23,6 @@ export const decimalEntre = (min, max) => (v) => {
   const n = Number(String(v).replace(',', '.'));
   return (Number.isFinite(n) && n > min && n <= max) || `Informe um valor maior que ${min} e até ${max}.`;
 };
-
-export const dataNaoFutura = (v) =>
-  !v || v <= hojeISO() || 'A data não pode ser no futuro.';
 
 export const telefone = (v) => {
   const d = String(v || '').replace(/\D/g, '');
