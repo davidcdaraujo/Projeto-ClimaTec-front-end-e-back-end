@@ -3,7 +3,7 @@ FACET-SNP-310 – Trabalho Final (2026.2)
 
 ## Integrantes
 - David Costa de Araújo – @davidcdaraujo
-- Lana Emanuele de S. Moraes
+- Lana Emanuele de Souza Moraes – @lana-moraes
 
 ## Tema, entidades e funcionalidades
 
